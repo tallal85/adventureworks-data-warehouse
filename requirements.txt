@@ -1,0 +1,10 @@
+# Core data stack
+pandas>=2.2.0
+sqlalchemy>=2.0.0
+pyodbc>=5.0.0
+
+# Testing
+pytest>=8.0.0
+
+# Optional: progress bars for large loads
+tqdm>=4.66.0
